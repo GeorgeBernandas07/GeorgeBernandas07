@@ -55,5 +55,5 @@
 </p>
 
 <p align="center">
-  <img src="./Assets/Alone.jpeg" alt="Footer Artwork" width="100%" />
+  <img src="Alone.jpeg" alt="Footer Artwork" width="100%" />
 </p>
